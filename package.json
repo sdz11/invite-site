@@ -1,0 +1,16 @@
+{
+  "name": "invite-site",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "encrypt": "node build.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "staticrypt": "3.5.4"
+  },
+  "private": "true"
+}

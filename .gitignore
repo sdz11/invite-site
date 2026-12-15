@@ -1,0 +1,8 @@
+# Private: never push these
+images/
+src/
+.build/
+
+# Tools / system
+node_modules/
+.DS_Store
